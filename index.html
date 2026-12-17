@@ -15,7 +15,7 @@
 :root{
   --bg:#eef1f4; --surface:#ffffff; --surface-2:#e3e8ee; --fg:#17202b; --muted:#5b6878; --line:#d3dae3;
   --accent:#1f6f78; --accent-fg:#ffffff;
-  --c-game:#b86a12; --c-home:#3c7a3a; --c-tool:#2f5fa8; --c-dev:#6b4fa0; --c-note:#8a5a44; --c-study:#a8325e;
+  --c-game:#b86a12; --c-home:#3c7a3a; --c-tool:#2f5fa8; --c-dev:#6b4fa0; --c-note:#8a5a44; --c-study:#a8325e; --c-sport:#c24a1c;
   --f-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --f-body:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
   --f-mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
@@ -24,11 +24,11 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#11161d; --surface:#19212b; --surface-2:#222c38; --fg:#e6ebf1; --muted:#93a0b0; --line:#2b3644;
   --accent:#4fb3bb; --accent-fg:#0d1418;
-  --c-game:#e7a14f; --c-home:#7cc278; --c-tool:#7ea6eb; --c-dev:#b49bea; --c-note:#d39d82; --c-study:#ec8db0; color-scheme:dark}}
+  --c-game:#e7a14f; --c-home:#7cc278; --c-tool:#7ea6eb; --c-dev:#b49bea; --c-note:#d39d82; --c-study:#ec8db0; --c-sport:#f28b5e; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#11161d; --surface:#19212b; --surface-2:#222c38; --fg:#e6ebf1; --muted:#93a0b0; --line:#2b3644;
   --accent:#4fb3bb; --accent-fg:#0d1418;
-  --c-game:#e7a14f; --c-home:#7cc278; --c-tool:#7ea6eb; --c-dev:#b49bea; --c-note:#d39d82; --c-study:#ec8db0; color-scheme:dark}
+  --c-game:#e7a14f; --c-home:#7cc278; --c-tool:#7ea6eb; --c-dev:#b49bea; --c-note:#d39d82; --c-study:#ec8db0; --c-sport:#f28b5e; color-scheme:dark}
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.45}
@@ -286,6 +286,10 @@ const GROUPS=[
   {n:"Hero Bingo",d:"Teil des Challenge Hubs als Artefakt",u:"https://claude.ai/artifact/SeHezUXwGW7ibM4YmCHLz7",m:"HB",i:"icons/herobingo.svg",h:1},
   {n:"All-time stats",d:"Statistiken des Challenge Hubs als Artefakt",u:"https://claude.ai/artifact/7sHADcEmU8FE86pujvLbRS",m:"AS",i:"icons/stats.svg",h:1},
   {n:"Mystery Heroes Hub",d:"Frühe Version des Challenge Hubs",u:"https://claude.ai/artifact/5KicoPefthxmLtqZ1ze1vX",m:"MH",i:"icons/mystery.svg",h:1}
+ ]},
+ {title:"Sport",cat:"--c-sport",items:[
+  {n:"Weidener TV Statistik",d:"Herren 1: Spielplan, Tabelle, Spielerwerte",u:"https://thisksad.github.io/Basketball-Stats/",m:"WTV",i:"icons/basketball.png"},
+  {n:"Weidener TV Statistik (Artefakt)",d:"Claude-Dashboard mit den Spielerwerten",u:"https://claude.ai/artifact/R1dBHsRC8SAj9njMEeL6DL",m:"WS",i:"icons/basketball.png",h:1}
  ]},
  {title:"Zuhause",cat:"--c-home",items:[
   {n:"Rezept-Bibliothek",d:"Rezepte aus Reels, mit Mengenfaktor und Kategorien",u:"https://rezeptlibrary.netlify.app",m:"RZ",i:"icons/rezepte.png"},
